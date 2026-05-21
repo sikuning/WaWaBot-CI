@@ -11,7 +11,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 |
 */
 
-$config['base_url']    = 'https://wa-api.knn.my.id/';
+$config['base_url']    = 'https://wa-api.wawabot.id/';
 $config['api_key']     = '';
 $config['account_id']  = 'user-1';
 $config['timeout']     = 30;

@@ -14,7 +14,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 class WaWaBot
 {
     /** @var string */
-    protected $baseUrl = 'https://wa-api.knn.my.id/';
+    protected $baseUrl = 'https://wa-api.wawabot.id/';
 
     /** @var string */
     protected $apiKey = '';

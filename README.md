@@ -1,6 +1,6 @@
 # WaWaBot — Library WhatsApp untuk CodeIgniter 3
 
-Library sederhana untuk mengirim pesan WhatsApp lewat API [wa-api.knn.my.id](https://wa-api.knn.my.id/).
+Library sederhana untuk mengirim pesan WhatsApp lewat API [wa-api.wawabot.id](https://wa-api.wawabot.id/).
 
 ## Instalasi
 
@@ -122,7 +122,7 @@ array(
 | `lookup($to)` | GET `/accounts/{id}/lookup` | Cek nomor WA |
 | `logout()` | POST `/accounts/{id}/logout` | Putus sesi |
 
-Base URL default: `https://wa-api.knn.my.id/` (bukan IP langsung).
+Base URL default: `https://wa-api.wawabot.id/` (bukan IP langsung).
 
 ## Contoh di Controller
 
